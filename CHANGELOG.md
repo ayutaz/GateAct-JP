@@ -3,7 +3,7 @@
 形式は [Keep a Changelog](https://keepachangelog.com/ja/1.1.0/)、バージョンは
 [Semantic Versioning](https://semver.org/lang/ja/) に従う。数値はすべて実測(`docs/research.md`)。
 
-## [0.1.0] - 未リリース
+## [0.1.0] - 2026-12-06
 
 最初の公開版(研究段階)。**ESP32-S3 実機での計測はまだ含まない**(ファームウェアのビルドとサイズのみ)。
 
